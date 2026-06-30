@@ -64,3 +64,7 @@ The adaptive engine is still being calibrated against real usage, and the early 
 ## Stack
 
 PHP 8.4 / Symfony 7.4, PostgreSQL, FrankenPHP. Milo on Anthropic Haiku, MiloTalk on a self-hosted Whisper. Stripe for billing. PWA, plus OCR to scan handwritten homework.
+
+---
+
+<sub>© 2026 Thibault Lafaurie. Words and diagrams, all rights reserved. Built with [Anthony Thomas](https://github.com/anthomas63), codebase private. Live at <a href="https://docendo.fr">docendo.fr</a>.</sub>
